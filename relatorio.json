@@ -1,0 +1,414 @@
+{
+    "data_geracao": "2026-06-27T21:32:17.821169",
+    "nome_carteira": "Carteira FIDC",
+    "total_registros": 200,
+    "valor_total": 3349700.5,
+    "taxa_inadimplencia_pct": 12.06,
+    "resumo_por_cedente": {
+        "Alfa Comercial Ltda": {
+            "quantidade": 2,
+            "valor_total": 23500.5
+        },
+        "Beta Serviços S.A.": {
+            "quantidade": 2,
+            "valor_total": 25100.0
+        },
+        "Gama Indústria ME": {
+            "quantidade": 2,
+            "valor_total": 12500.0
+        },
+        "Delta Factoring": {
+            "quantidade": 2,
+            "valor_total": 52200.0
+        },
+        "Épsilon Crédito": {
+            "quantidade": 2,
+            "valor_total": 24500.0
+        },
+        "Zeta Comércio": {
+            "quantidade": 2,
+            "valor_total": 13700.0
+        },
+        "Eta Logística": {
+            "quantidade": 2,
+            "valor_total": 42000.0
+        },
+        "Theta Atacado": {
+            "quantidade": 2,
+            "valor_total": 33000.0
+        },
+        "Iota Serviços": {
+            "quantidade": 2,
+            "valor_total": 13000.0
+        },
+        "Kappa Distribuidora": {
+            "quantidade": 2,
+            "valor_total": 27800.0
+        },
+        "Lambda Importações": {
+            "quantidade": 2,
+            "valor_total": 76000.0
+        },
+        "Mu Tecnologia": {
+            "quantidade": 2,
+            "valor_total": 11500.0
+        },
+        "Nu Consultoria": {
+            "quantidade": 2,
+            "valor_total": 23500.0
+        },
+        "Xi Engenharia": {
+            "quantidade": 2,
+            "valor_total": 74000.0
+        },
+        "Omicron Saúde": {
+            "quantidade": 2,
+            "valor_total": 13900.0
+        },
+        "Pi Alimentos": {
+            "quantidade": 2,
+            "valor_total": 40800.0
+        },
+        "Rho Varejo": {
+            "quantidade": 2,
+            "valor_total": 16700.0
+        },
+        "Sigma Construções": {
+            "quantidade": 2,
+            "valor_total": 37200.0
+        },
+        "Tau Mineração": {
+            "quantidade": 2,
+            "valor_total": 56500.0
+        },
+        "Upsilon Energia": {
+            "quantidade": 2,
+            "valor_total": 31100.0
+        },
+        "Phi Transportes": {
+            "quantidade": 2,
+            "valor_total": 23300.0
+        },
+        "Chi Agronegócio": {
+            "quantidade": 2,
+            "valor_total": 51500.0
+        },
+        "Psi Farmacêutica": {
+            "quantidade": 2,
+            "valor_total": 7200.0
+        },
+        "Omega Financeira": {
+            "quantidade": 2,
+            "valor_total": 96000.0
+        },
+        "Alpha Prime": {
+            "quantidade": 2,
+            "valor_total": 62000.0
+        },
+        "Beta Secundária": {
+            "quantidade": 2,
+            "valor_total": 39500.0
+        },
+        "Gama Terciária": {
+            "quantidade": 2,
+            "valor_total": 9500.0
+        },
+        "Delta Quaternária": {
+            "quantidade": 2,
+            "valor_total": 27200.0
+        },
+        "Épsilon Quinta": {
+            "quantidade": 2,
+            "valor_total": 19100.0
+        },
+        "Zeta Sexta": {
+            "quantidade": 2,
+            "valor_total": 13400.0
+        },
+        "Eta Sétima": {
+            "quantidade": 2,
+            "valor_total": 30800.0
+        },
+        "Theta Oitava": {
+            "quantidade": 2,
+            "valor_total": 43500.0
+        },
+        "Iota Nona": {
+            "quantidade": 2,
+            "valor_total": 24400.0
+        },
+        "Kappa Décima": {
+            "quantidade": 2,
+            "valor_total": 35300.0
+        },
+        "Lambda Décima Primeira": {
+            "quantidade": 2,
+            "valor_total": 19300.0
+        },
+        "Mu Décima Segunda": {
+            "quantidade": 2,
+            "valor_total": 11900.0
+        },
+        "Nu Décima Terceira": {
+            "quantidade": 2,
+            "valor_total": 63500.0
+        },
+        "Xi Décima Quarta": {
+            "quantidade": 2,
+            "valor_total": 15600.0
+        },
+        "Omicron Décima Quinta": {
+            "quantidade": 2,
+            "valor_total": 48000.0
+        },
+        "Pi Décima Sexta": {
+            "quantidade": 2,
+            "valor_total": 33100.0
+        },
+        "Rho Décima Sétima": {
+            "quantidade": 2,
+            "valor_total": 25000.0
+        },
+        "Sigma Décima Oitava": {
+            "quantidade": 2,
+            "valor_total": 57000.0
+        },
+        "Tau Décima Nona": {
+            "quantidade": 2,
+            "valor_total": 14000.0
+        },
+        "Upsilon Vigésima": {
+            "quantidade": 2,
+            "valor_total": 37200.0
+        },
+        "Phi Vigésima Primeira": {
+            "quantidade": 2,
+            "valor_total": 45500.0
+        },
+        "Chi Vigésima Segunda": {
+            "quantidade": 2,
+            "valor_total": 29400.0
+        },
+        "Psi Vigésima Terceira": {
+            "quantidade": 2,
+            "valor_total": 21600.0
+        },
+        "Omega Vigésima Quarta": {
+            "quantidade": 2,
+            "valor_total": 52700.0
+        },
+        "Alpha Vigésima Quinta": {
+            "quantidade": 2,
+            "valor_total": 16300.0
+        },
+        "Beta Vigésima Sexta": {
+            "quantidade": 2,
+            "valor_total": 36300.0
+        },
+        "Gama Vigésima Sétima": {
+            "quantidade": 2,
+            "valor_total": 23500.0
+        },
+        "Delta Vigésima Oitava": {
+            "quantidade": 2,
+            "valor_total": 60500.0
+        },
+        "Épsilon Vigésima Nona": {
+            "quantidade": 2,
+            "valor_total": 11700.0
+        },
+        "Zeta Trigésima": {
+            "quantidade": 2,
+            "valor_total": 42500.0
+        },
+        "Eta Trigésima Primeira": {
+            "quantidade": 2,
+            "valor_total": 31200.0
+        },
+        "Theta Trigésima Segunda": {
+            "quantidade": 2,
+            "valor_total": 18300.0
+        },
+        "Iota Trigésima Terceira": {
+            "quantidade": 2,
+            "valor_total": 49200.0
+        },
+        "Kappa Trigésima Quarta": {
+            "quantidade": 2,
+            "valor_total": 13000.0
+        },
+        "Lambda Trigésima Quinta": {
+            "quantidade": 2,
+            "valor_total": 65500.0
+        },
+        "Mu Trigésima Sexta": {
+            "quantidade": 2,
+            "valor_total": 16700.0
+        },
+        "Nu Trigésima Sétima": {
+            "quantidade": 2,
+            "valor_total": 39300.0
+        },
+        "Xi Trigésima Oitava": {
+            "quantidade": 2,
+            "valor_total": 26200.0
+        },
+        "Omicron Trigésima Nona": {
+            "quantidade": 2,
+            "valor_total": 45800.0
+        },
+        "Pi Quadragésima": {
+            "quantidade": 2,
+            "valor_total": 11100.0
+        },
+        "Rho Quadragésima Primeira": {
+            "quantidade": 2,
+            "valor_total": 57800.0
+        },
+        "Sigma Quadragésima Segunda": {
+            "quantidade": 2,
+            "valor_total": 33900.0
+        },
+        "Tau Quadragésima Terceira": {
+            "quantidade": 2,
+            "valor_total": 19600.0
+        },
+        "Upsilon Quadragésima Quarta": {
+            "quantidade": 2,
+            "valor_total": 51000.0
+        },
+        "Phi Quadragésima Quinta": {
+            "quantidade": 2,
+            "valor_total": 15500.0
+        },
+        "Chi Quadragésima Sexta": {
+            "quantidade": 2,
+            "valor_total": 35700.0
+        },
+        "Psi Quadragésima Sétima": {
+            "quantidade": 2,
+            "valor_total": 24300.0
+        },
+        "Omega Quadragésima Oitava": {
+            "quantidade": 2,
+            "valor_total": 59200.0
+        },
+        "Alpha Quadragésima Nona": {
+            "quantidade": 2,
+            "valor_total": 13300.0
+        },
+        "Beta Quinquagésima": {
+            "quantidade": 2,
+            "valor_total": 44000.0
+        },
+        "Gama Quinquagésima Primeira": {
+            "quantidade": 2,
+            "valor_total": 29800.0
+        },
+        "Delta Quinquagésima Segunda": {
+            "quantidade": 2,
+            "valor_total": 18000.0
+        },
+        "Épsilon Quinquagésima Terceira": {
+            "quantidade": 2,
+            "valor_total": 53700.0
+        },
+        "Zeta Quinquagésima Quarta": {
+            "quantidade": 2,
+            "valor_total": 12100.0
+        },
+        "Eta Quinquagésima Quinta": {
+            "quantidade": 2,
+            "valor_total": 63200.0
+        },
+        "Theta Quinquagésima Sexta": {
+            "quantidade": 2,
+            "valor_total": 17400.0
+        },
+        "Iota Quinquagésima Sétima": {
+            "quantidade": 2,
+            "valor_total": 40000.0
+        },
+        "Kappa Quinquagésima Oitava": {
+            "quantidade": 2,
+            "valor_total": 26900.0
+        },
+        "Lambda Quinquagésima Nona": {
+            "quantidade": 2,
+            "valor_total": 46700.0
+        },
+        "Mu Sexagésima": {
+            "quantidade": 2,
+            "valor_total": 11500.0
+        },
+        "Nu Sexagésima Primeira": {
+            "quantidade": 2,
+            "valor_total": 59500.0
+        },
+        "Xi Sexagésima Segunda": {
+            "quantidade": 2,
+            "valor_total": 34600.0
+        },
+        "Omicron Sexagésima Terceira": {
+            "quantidade": 2,
+            "valor_total": 20200.0
+        },
+        "Pi Sexagésima Quarta": {
+            "quantidade": 2,
+            "valor_total": 52300.0
+        },
+        "Rho Sexagésima Quinta": {
+            "quantidade": 2,
+            "valor_total": 16100.0
+        },
+        "Sigma Sexagésima Sexta": {
+            "quantidade": 2,
+            "valor_total": 37100.0
+        },
+        "Tau Sexagésima Sétima": {
+            "quantidade": 2,
+            "valor_total": 25100.0
+        },
+        "Upsilon Sexagésima Oitava": {
+            "quantidade": 2,
+            "valor_total": 60500.0
+        },
+        "Phi Sexagésima Nona": {
+            "quantidade": 2,
+            "valor_total": 13700.0
+        },
+        "Chi Septuagésima": {
+            "quantidade": 2,
+            "valor_total": 45400.0
+        },
+        "Psi Septuagésima Primeira": {
+            "quantidade": 2,
+            "valor_total": 30500.0
+        },
+        "Omega Septuagésima Segunda": {
+            "quantidade": 2,
+            "valor_total": 18700.0
+        },
+        "Alpha Septuagésima Terceira": {
+            "quantidade": 2,
+            "valor_total": 55000.0
+        },
+        "Beta Septuagésima Quarta": {
+            "quantidade": 2,
+            "valor_total": 12500.0
+        },
+        "Gama Septuagésima Quinta": {
+            "quantidade": 2,
+            "valor_total": 64700.0
+        },
+        "Delta Septuagésima Sexta": {
+            "quantidade": 2,
+            "valor_total": 18100.0
+        }
+    },
+    "alertas": [
+        "Cabeçalho duplicado removido",
+        "Registros duplicados removidos",
+        "1 valores ausentes restaurados para 0"
+    ]
+}
